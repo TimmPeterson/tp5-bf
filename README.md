@@ -1,4 +1,4 @@
-# Copmile-time Brainfuck compiler
+# Copmile-time Brainfuck interpreter
 It is well known that <i><b>C++ templates</b></i> are <b><i>Turing complete</b></i>. 
 Hence we can implement any computable function using only templates. 
 Of course this function will be completely evaluated in compile time. 
